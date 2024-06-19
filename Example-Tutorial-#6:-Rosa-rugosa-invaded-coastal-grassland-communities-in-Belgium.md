@@ -12,6 +12,8 @@ illustrate how to retrieve a dataset from the EcoSIS spectral database,
 choose the “optimal” number of plsr components, and fit a plsr model for
 leaf nitrogen content (Narea, g/m2)
 
+DOI: https://doi.org/10.1111/1365-2745.13389
+
 ### Getting Started
 
 ### Load libraries
