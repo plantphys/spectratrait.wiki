@@ -4,11 +4,11 @@ We hope you find this R package useful when exploring the development of novel p
 
 <br>
 
-Example tutorial #1: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%231:-Ely-et-al.-2019-dataset)
+Example tutorial #1: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%2301:-Ely-et-al.-2019-dataset)
 
-Example tutorial #2: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%232:-Ely-et-al.-2019-dataset)
+Example tutorial #2: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%2302:-Ely-et-al.-2019-dataset)
 
-Example tutorial #3: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%233:-Leaf-reflectance-plant-functional-gradient-IFGG-KIT)
+Example tutorial #3: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%2303:-Leaf-reflectance-plant-functional-gradient-IFGG-KIT)
 
 Example tutorial #4: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%2304:-NEON-CONUS-dataset)
 
