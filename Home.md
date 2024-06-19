@@ -8,3 +8,10 @@ Example tutorial #1: [click here](https://github.com/plantphys/spectratrait/wiki
 Example tutorial #2: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%232:-Ely-et-al.-2019-dataset)
 
 Example tutorial #3: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%233:-Leaf-reflectance-plant-functional-gradient-IFGG-KIT)
+
+Example tutorial #4: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%2304:-NEON-CONUS-dataset)
+
+Example tutorial #5: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%2305:-NEON-CONUS-dataset-%E2%80%90-canopy-spectra)
+
+Example tutorial #6: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%2306:-Rosa-rugosa-invaded-coastal-grassland-communities-in-Belgium)
+
