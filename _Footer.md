@@ -1,1 +1,1 @@
-![](graphics/Leaf_Anatomy_Figure.jpg) ![](graphics/Spectral Signatures_rev110818.jpg) 
+![](graphics/Leaf_Anatomy_Figure.jpg "") ![](graphics/Spectral Signatures_rev110818.jpg "") 
