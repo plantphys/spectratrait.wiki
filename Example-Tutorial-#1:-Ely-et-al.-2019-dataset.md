@@ -12,6 +12,8 @@ illustrate how to load an internal dataset (“ely_plsr_data”), choose the
 “optimal” number of plsr components, and fit a plsr model for leaf
 nitrogen content (Narea, g/m2)
 
+DOI: https://doi.org/10.1093/jxb/erz061
+
 ### Getting Started
 
 ### Load libraries
