@@ -5,6 +5,6 @@
 
 Example tutorial #1: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%231:-Ely-et-al.-2019-dataset)
 
-Example tutorial #2: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%231:-Ely-et-al.-2019-dataset)
+Example tutorial #2: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%232:-Ely-et-al.-2019-dataset)
 
 Example tutorial #3: [click here](https://github.com/plantphys/spectratrait/wiki/Example-Tutorial-%233:-Leaf-reflectance-plant-functional-gradient-IFGG-KIT)
