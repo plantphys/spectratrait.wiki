@@ -1,0 +1,1 @@
+![](graphics/Leaf_Anatomy_Figure.jpg)
